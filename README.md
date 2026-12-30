@@ -1,29 +1,55 @@
-# BITFORGE: L'Arcipelago del Silicio
+<div align="center">
 
-A Forager-like 2D game themed around computer engineering. Pixel art is drawn procedurally, music and sound effects are synthesized live, and the whole game is a single HTML file with no dependencies.
+<a href="https://mayday-gaming.github.io/bitforge/"><img src="docs/cover.jpg" alt="Pixel art islands in a teal sea with the BITFORGE title" width="860"></a>
 
-**Play:** open `index.html` in a browser. It runs on desktop and on phones in landscape. With GitHub Pages enabled on the `main` branch, it is playable at `https://mayday-gaming.github.io/bitforge/`.
+# Bitforge
 
-## The game
+**L'Arcipelago del Silicio: a Forager-like game about computer engineering, from sand to CPU.**
 
-The Great Segfault has shattered the world's Kernel. Together with ADA, your debug assistant, you rebuild it across 7 chapters: mine silicon and copper, smelt wafers, print transistors and chips, assemble CPUs, bring the network online, solve 4 logic-gate terminals and defeat the boss SEGFAULT. After the ending the world turns into `while(true)`: infinite islands and endless releases of the Singularity Core.
+[![Play in your browser](https://img.shields.io/badge/▶_play-in_your_browser-2f9e6e?style=for-the-badge)](https://mayday-gaming.github.io/bitforge/)
 
-- Side quests: the intern, the sysadmin, the product owner (timed), the old hacker (CS quiz), the DBA and the rubber duck
+![version: 0.1.0](https://img.shields.io/badge/version-0.1.0-3f8f88) ![platform: desktop + phone (landscape)](https://img.shields.io/badge/platform-desktop_+_phone_(landscape)-555) ![language: Italian](https://img.shields.io/badge/language-Italian-555)
+
+</div>
+
+The Great Segfault has shattered the world's Kernel. Together with ADA, your debug assistant, you rebuild it across seven chapters: mine silicon and copper, smelt wafers, print transistors and chips, assemble the CPU and bring the islands back online.
+
+## Features
+
+- Side quests with the intern, the sysadmin, the product owner (timed), the old hacker (a computer science quiz), the DBA and the rubber duck
 - Random events: Packet Rain, DDoS Attack, Blackout, Hackathon, Cache Meteor, License Merchant, Cosmic Bit Flip, Friday Deploy
-- Day/night cycle with dynamic lighting, 9 buildings, 5 tools, 8 skills, endless ticket board
-- Autosave to `localStorage`
+- A day and night cycle with dynamic lighting, 9 buildings, 5 tools, 8 skills and an endless ticket board
+- Pixel art drawn procedurally and music synthesised live
+- Autosave in the browser
 
 ## Controls
 
 | | Desktop | Phone (landscape) |
-|---|---|---|
-| Move | WASD / arrows | Drag on the left half |
-| Mine / attack | Hold mouse or Space | AZIONE button |
-| Interact | E | USA button, or tap |
-| Backpack / Build / Map / Menu | I / B / M / Esc | Top-right buttons |
+| --- | --- | --- |
+| Move | `WASD` / arrows | Drag on the left half |
+| Mine / attack | Hold the mouse or `Space` | AZIONE button |
+| Interact | `E` | USA button, or tap |
+| Backpack / Build / Map / Menu | `I` / `B` / `M` / `Esc` | Top-right buttons |
 
-## Development
+## Run it locally
 
-Sources live in `src/` (HTML+CSS shell and JavaScript split by area). Run `./build.sh` to regenerate `index.html`.
+Open `index.html` in a browser. Sources live in `src/` (HTML and CSS shell, JavaScript split by area);
+run `./build.sh` to regenerate `index.html`.
 
-The UI and in-game text are in Italian.
+## Built with
+
+- Plain JavaScript bundled into one HTML file
+- Canvas pixel art and Web Audio
+
+## Changelog and authors
+
+- What changed in each version: [CHANGELOG.md](CHANGELOG.md)
+- Who made what, and the work by others it uses: [AUTHORS.md](AUTHORS.md)
+
+---
+
+<div align="center">
+
+<sub>Part of <a href="https://mayday-gaming.github.io/"><b>Mayday Gaming</b></a>, hand-made games that run in the browser · made by <a href="https://github.com/its-me-mayday">Luca Maggio</a></sub>
+
+</div>
